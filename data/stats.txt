@@ -1,0 +1,8 @@
+Size: 5
+Total: 31, Unique: 12
+Size: 10
+Total: 1023, Unique: 143
+Size: 15
+Total: 32767, Unique: 1596
+Size: 20
+Total: 1048575, Unique: 17710
